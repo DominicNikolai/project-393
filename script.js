@@ -1,4 +1,3 @@
-"use strict";
 
 /* Inspired by
 Electric Field Lines (https://codepen.io/EpicCoder_2002/pen/KERjgm)
