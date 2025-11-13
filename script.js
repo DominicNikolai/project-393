@@ -1,6 +1,6 @@
 window.addEventListener('load', function () {
-  const NBREF = 3; // integer the greater this number is,the closer charges are
-  const NBREFHEX = 2; // integerthe greater this number is,the closer charges are
+  const NBREF = 3; 
+  const NBREFHEX = 2; 
   const RADIUS = 2;
   const PART_MIN = 2; // min number of particles starting from each positive source
   const PART_MAX = 16; // max number of particles starting from each positive source
